@@ -19,6 +19,7 @@ lib
 .idea
 .sublime-project
 .vscode
+.serena
 
 *.log*
 

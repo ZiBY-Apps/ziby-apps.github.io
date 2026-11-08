@@ -14,6 +14,7 @@ export const gameKit: AppData = {
   withAdmob: true,
   withAnalytics: true,
   withCrashlytics: true,
+  withCloudSync: true,
   translations: {
     uk: {
       subtitle: 'Колекція настільних ігор: правила, кубики, колоди',

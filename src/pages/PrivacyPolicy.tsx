@@ -159,11 +159,25 @@ const PrivacyPolicy: React.FC = () => {
           </ul>
           <p>{t('Service Providers Desc 2')}</p>
 
+          {app?.withCloudSync && (
+            <>
+              <h2>{t('Cloud Sync')}</h2>
+              <p>{t('Cloud Sync Desc 1', { appName })}</p>
+              <p>{t('Cloud Sync Data Lead')}</p>
+              <ul className="list-disc pl-5 space-y-2 mb-4">
+                {[1, 2, 3].map(index => (
+                  <li key={index}>{t(`Cloud Sync List ${index}`)}</li>
+                ))}
+              </ul>
+              <p>{t('Cloud Sync Desc 2')}</p>
+            </>
+          )}
+
           <h2>{t('Security')}</h2>
           <p>{t('Security Desc')}</p>
 
           <h2>{t('Data Deletion')}</h2>
-          <p>{t('Data Deletion Desc')}</p>
+          <p>{app?.withCloudSync ? t('Cloud Sync Data Deletion Desc') : t('Data Deletion Desc')}</p>
 
           <h2>{t('Links to Other Sites')}</h2>
           <p>{t('Links to Other Sites Desc')}</p>

@@ -10,6 +10,7 @@ export interface AppData {
   withAdmob: boolean;
   withAnalytics: boolean;
   withCrashlytics: boolean;
+  withCloudSync?: boolean;
   comingSoon?: boolean;
   translations?: {
     [key: string]: {
